@@ -1,0 +1,5 @@
+{
+  "name": "Grid-Workforce EV Policy Simulator",
+  "description": "A high-fidelity 3D simulation tool for analyzing EV grid modernization policies using Monte Carlo methods and 3D force-directed network visualization.",
+  "requestFramePermissions": []
+}
